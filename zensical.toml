@@ -1,3 +1,19 @@
 [project]
-site_name = "winter-wonder-prints"
+site_name = "Winter Wonder Prints"
 site_url = "https://martynvdijke.github.io/winter-wonder-prints/"
+site_description = "A print portfolio of winter-themed work."
+
+nav = [
+  { "Home" = "index.md" },
+  { "Prints" = "prints/index.md" },
+]
+
+[project.theme]
+language = "en"
+features = [
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.sections",
+  "navigation.top",
+  "search.highlight",
+]
